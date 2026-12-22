@@ -192,3 +192,8 @@
 ### 冯如杯
 
 - [Github - GFCYqw/Fengrubei_LaTeX_Template](https://github.com/GFCYqw/Fengrubei_LaTeX_Template) 【LATEX】冯如杯创意赛道LaTeX模板，有一些与规范不符的地方，可能需要手动改改
+
+### 财务系统
+
+- [GitHub - CoolwindHF/Auto-BUAA-icw](https://github.com/CoolwindHF/Auto-BUAA-icw) 【PYTHON】北航「网上财务综合信息系统」学生收入自动监控 —— 助学金 / 助研津贴 / 劳务费一到账，邮件第一时间通知
+
