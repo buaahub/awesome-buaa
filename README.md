@@ -153,7 +153,7 @@
 
 - [GitHub - xdedss/dist_bhpan: 北航网盘命令行工具](https://github.com/xdedss/dist_bhpan) 【PYTHON】
 
-- [GitHub - Fucov/PanCLI: 北航网盘沉浸式REPL命令行工具](https://github.com/Fucov/PanCLI) 【PYTHON】基于 AnyShare 7 架构，提供带状态保持（CWD）的沉浸式交互式 REPL 终端，支持 `cd`/`ls`/`tree`/`rm`/`mv`/`cp`/`upload`/`download` 等 Unix 风格命令，由 `xdedss/dist_bhpan` 演进而来
+- [GitHub - Fucov/Pansh: 北航网盘沉浸式REPL命令行工具](https://github.com/Fucov/Pansh) 【PYTHON】基于 AnyShare 7 架构，提供带状态保持（CWD）的沉浸式交互式 REPL 终端，支持 `cd`/`ls`/`tree`/`rm`/`mv`/`cp`/`upload`/`download` 等 Unix 风格命令，由 `xdedss/dist_bhpan` 演进而来
 
 ### 三系工具
 
