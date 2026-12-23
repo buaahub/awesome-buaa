@@ -155,6 +155,8 @@
 
 - [GitHub - Fucov/PanCLI: 北航网盘沉浸式REPL命令行工具](https://github.com/Fucov/PanCLI) 【PYTHON】基于 AnyShare 7 架构，提供带状态保持（CWD）的沉浸式交互式 REPL 终端，支持 `cd`/`ls`/`tree`/`rm`/`mv`/`cp`/`upload`/`download` 等 Unix 风格命令，由 `xdedss/dist_bhpan` 演进而来
 
+- [GitHub - anthony-rm/bhpan-for-mac: 非官方 macOS 原生北航云盘客户端（访达位置 + 菜单栏应用 + CLI）](https://github.com/anthony-rm/bhpan-for-mac) 【SWIFT】在访达中按需下载、离线固定、上传/重命名/移动/删除，支持分享链接与版本历史，零第三方依赖，免费开源
+
 ### 三系工具
 
 - [GitHub - AccSrd/BUAA_Course_Automation: 北京航空航天大学自动化专业课程资料 BUAA Course Material of Major in Automation](https://github.com/AccSrd/BUAA_Course_Automation)【RICHTEXT】
